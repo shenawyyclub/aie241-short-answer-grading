@@ -7,7 +7,11 @@
 **Can a model estimate a student's score on a question it has never seen?** GradeLens compares an English short answer with an instructor reference and estimates a grade from 0 to 5. The Streamlit app shows how each feature contributes to the prediction. The experiments use computer science questions from Mohler ASAG.
 
 **AIE241 · Natural Language Processing**
-Ahmed Elsayed (team lead) · Helmy Nasr · Moataz Ahmed Salama
+Student ID	Name	
+A20000919	Moataz Ahmed Salama
+222102527	Helmy Nasr	
+222100036	Ahmed ELsayed Elshenawy (team leader)	
+
 
 ## Quick start
 
@@ -105,4 +109,4 @@ The [test suite](tests/) covers preprocessing, model comparisons, split integrit
 - Michael Mohler, Razvan Bunescu and Rada Mihalcea (2011). [Learning to Grade Short Answer Questions using Semantic Similarity Measures and Dependency Graph Alignments](https://aclanthology.org/P11-1076/).
 - [MohlerASAG conversion by nkazi](https://huggingface.co/datasets/nkazi/MohlerASAG), listed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [sample](data/sample_data.csv) selects ten training responses and renames the reference and score columns. The split assignments are project-specific.
 - [Sentence Transformers · all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) provides the pretrained encoder and tokenizer. The project uses frozen weights.
-- **AI assistance** — ChatGPT assisted with repository setup, the data audit and split, preprocessing, TF-IDF and SBERT implementations, Ridge experiments, error analysis, evaluation, the Streamlit app, testing and documentation.
+- **AI assistance** — ChatGPT assisted with repository setup, the data audit and split, preprocessing,
