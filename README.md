@@ -1,10 +1,10 @@
-![GradeLens · Automated short answer grading](docs/gradelens.svg)
+
 
 [Quick start](#quick-start) · [Live demo](docs/live-demo.md) · [Executed notebook](notebooks/main_experiments.ipynb) · [Experiments](docs/experiments.md) · [Test results](#test-results)
 
-# GradeLens
 
-**Can a model estimate a student's score on a question it has never seen?** GradeLens compares an English short answer with an instructor reference and estimates a grade from 0 to 5. The Streamlit app shows how each feature contributes to the prediction. The experiments use computer science questions from Mohler ASAG.
+
+**Can a model estimate a student's score on a question it has never seen?** Our project compares an English short answer with an instructor reference and estimates a grade from 0 to 5. The Streamlit app shows how each feature contributes to the prediction. The experiments use computer science questions from Mohler ASAG.
 
 **AIE241 · Natural Language Processing**
 Student ID	Name	
