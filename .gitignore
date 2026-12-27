@@ -1,0 +1,30 @@
+# Local Python environments, caches and editor settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local credentials and private demo exports
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+gradelens_trace*.json
+AIE241-Team.md
+
+# Downloaded or regenerated files
+data/*
+!data/sample_data.csv
+models/
+*.onnx
+*.parquet
+notebooks/*_rerun.ipynb

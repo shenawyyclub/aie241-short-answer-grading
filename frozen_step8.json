@@ -1,0 +1,62 @@
+{
+  "primary_model": "hybrid",
+  "primary_metric": "MAE",
+  "selection": "Lowest validation MAE among guarded variants",
+  "fit_split": "train",
+  "alpha": 1.0,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_length": 256,
+  "sha256": {
+    "onnx/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "splits_sha256": "ead5ab129e29570254e1fee35aadb4af8c78f7166ef2c459171e618b60d8226f",
+  "n": {
+    "train": 1596,
+    "validation": 311,
+    "test": 353
+  },
+  "weights": {
+    "hybrid": {
+      "intercept": 2.783707670629257,
+      "weights": {
+        "cosine": 1.1702891303199305,
+        "length_ratio": 0.2191937295554431,
+        "lemma_coverage": 1.2751907795420876,
+        "negation_mismatch": 0.04235187949065569
+      }
+    },
+    "lemma": {
+      "intercept": 2.9412259801336234,
+      "weights": {
+        "cosine": 1.1792444878126904,
+        "lemma_coverage": 1.3389339098905326
+      }
+    },
+    "step6": {
+      "intercept": 2.736371404516356,
+      "weights": {
+        "cosine": 2.4518741223935074
+      }
+    }
+  },
+  "tfidf": {
+    "intercept": 3.5844042236123044,
+    "slope": 2.005729178379392
+  },
+  "methods": [
+    "train_mean",
+    "tfidf_direct",
+    "tfidf_ridge",
+    "sbert_direct",
+    "sbert_ridge",
+    "guard",
+    "lemma",
+    "hybrid"
+  ],
+  "bounds": [
+    0,
+    5
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 208" width="1120" height="208" role="img" aria-labelledby="title">
+  <title id="title">GradeLens · Automated short answer grading · AIE241 Natural Language Processing</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".55">
+      <stop stop-color="#112342"/><stop offset="1" stop-color="#1e3878"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#afcaff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="208" rx="18" fill="url(#bg)"/>
+  <rect x="615" width="495" height="208" fill="url(#dots)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="47" y="46" font-size="14" font-weight="700" letter-spacing="2.4" fill="#75e1d5">AIE241  /  NATURAL LANGUAGE PROCESSING</text>
+    <text x="44" y="119" font-size="72" font-weight="700" letter-spacing="-3" fill="white">Grade<tspan fill="#8db4ff">Lens</tspan></text>
+    <text x="47" y="167" fill="#dce8ff" font-size="25">Automated short answer grading</text>
+    <g fill="none" stroke-width="2.5">
+      <path d="M770 62C857 62 852 104 941 104" stroke="#7ae8d1"/>
+      <path d="M770 146C857 146 852 104 941 104" stroke="#92adff"/>
+      <circle cx="1000" cy="104" r="59" stroke="#5070ad" stroke-width="9"/>
+      <circle cx="1000" cy="104" r="59" stroke="#76e5d0" stroke-width="9" stroke-dasharray="286 371" stroke-linecap="round" transform="rotate(-90 1000 104)"/>
+      <rect x="630" y="34" width="140" height="56" rx="10" stroke="#7ae8d1" fill="#173457"/>
+      <rect x="630" y="118" width="140" height="56" rx="10" stroke="#92adff" fill="#193366"/>
+    </g>
+    <g stroke-linecap="round" stroke-width="5">
+      <path d="M650 54h54m12 0h33m-99 16h34m12 0h39" stroke="#7ae8d1"/>
+      <path d="M650 138h37m12 0h50m-99 16h58" stroke="#aac4ff"/>
+    </g>
+    <text x="1000" y="113" text-anchor="middle" font-size="27" font-weight="600" fill="#fff">0–5</text>
+  </g>
+</svg>

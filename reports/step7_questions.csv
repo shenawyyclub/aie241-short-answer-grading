@@ -1,0 +1,11 @@
+question,n,prior_MAE,selected_MAE,gain
+Briefly describe the divide-and-conquer paradigm.,30,0.5865291652970039,0.553492808288386,0.03303635700861804
+"Briefly, how does selection sort work?",28,0.8082121749032531,0.9156648310920604,-0.1074526561888072
+How are objects initialized when they are created?,29,1.2379865504573073,1.0951249650267907,0.14286158543051672
+What does the address (&) operator return?,26,0.3503585533919185,0.2441033232083283,0.10625523018359015
+What is a leaf?,24,0.39693673532361623,0.2861275853562652,0.11080914996735103
+What is a queue?,55,0.9088845100126182,1.0132971634158663,-0.10441265340324822
+"What is the difference between an array declared as static, and one that is not?",29,0.4987406273846029,0.5499848721482085,-0.05124424476360559
+What is the main difference between a string of characters that is read into a variable of type string versus a variable of type char[]?,30,1.0233236504801944,1.0879315815444295,-0.0646079310642353
+What is the main difference between a while and a do...while statement?,29,0.4710911560905067,0.3176709248003583,0.1534202312901484
+What is the scope of global variables?,31,0.785188760276507,0.6558708249187017,0.12931793535780525

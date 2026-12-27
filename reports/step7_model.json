@@ -1,0 +1,74 @@
+{
+  "selected": "hybrid",
+  "alpha": 1.0,
+  "params": {
+    "intercept": 2.783707670629257,
+    "weights": {
+      "cosine": 1.1702891303199305,
+      "length_ratio": 0.2191937295554431,
+      "lemma_coverage": 1.2751907795420876,
+      "negation_mismatch": 0.04235187949065569
+    }
+  },
+  "models": {
+    "step6": {
+      "intercept": 2.736371404516356,
+      "weights": {
+        "cosine": 2.4518741223935074
+      }
+    },
+    "guard": {
+      "intercept": 2.736371404516356,
+      "weights": {
+        "cosine": 2.4518741223935074
+      }
+    },
+    "length": {
+      "intercept": 2.342258523175332,
+      "weights": {
+        "cosine": 2.2526482980124265,
+        "length_ratio": 0.611116114800584
+      }
+    },
+    "coverage": {
+      "intercept": 2.9520562715493304,
+      "weights": {
+        "cosine": 1.339470577790809,
+        "coverage": 1.2196320858049743
+      }
+    },
+    "lemma": {
+      "intercept": 2.9412259801336234,
+      "weights": {
+        "cosine": 1.1792444878126904,
+        "lemma_coverage": 1.3389339098905326
+      }
+    },
+    "negation": {
+      "intercept": 2.738661806289003,
+      "weights": {
+        "cosine": 2.451189117274975,
+        "negation_mismatch": -0.015141988014107476
+      }
+    },
+    "hybrid": {
+      "intercept": 2.783707670629257,
+      "weights": {
+        "cosine": 1.1702891303199305,
+        "length_ratio": 0.2191937295554431,
+        "lemma_coverage": 1.2751907795420876,
+        "negation_mismatch": 0.04235187949065569
+      }
+    },
+    "weighted": {
+      "intercept": 1.7430872601847953,
+      "weights": {
+        "cosine": 1.8271318707128414,
+        "length_ratio": 0.38043683537476347,
+        "lemma_coverage": 1.8329675349293326,
+        "negation_mismatch": -0.014104187273500086
+      }
+    }
+  },
+  "selection": "Lowest validation MAE among guarded variants"
+}

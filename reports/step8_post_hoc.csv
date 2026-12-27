@@ -1,0 +1,2 @@
+method,constant,MAE,RMSE,Pearson_r,test_n,full_marks
+train_median_post_hoc,4.5,0.7110481586402266,1.0237961907658326,,353,179
